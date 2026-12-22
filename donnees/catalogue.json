@@ -1,0 +1,1094 @@
+{
+"date": "2026-12-22",
+"groupes": [
+"Objets à collectionner",
+"Armes",
+"Secrets et easter eggs",
+"Braquages et crime",
+"Activités",
+"Véhicules",
+"Lieux"
+],
+"cats": [
+{
+"k": "card",
+"n": "Cartes à collectionner",
+"g": 0,
+"c": "#ffd166",
+"p": 14,
+"cent": 1,
+"on": 1,
+"coche": 1
+},
+{
+"k": "flamingo",
+"n": "Flamants à cocaïne",
+"g": 0,
+"c": "#ff6fae",
+"p": 78,
+"cent": 1,
+"on": 1,
+"coche": 1
+},
+{
+"k": "magazine",
+"n": "Magazines, livres et comics",
+"g": 0,
+"c": "#c77dff",
+"p": 39,
+"cent": 1,
+"on": 1,
+"coche": 1
+},
+{
+"k": "package",
+"n": "Colis cachés",
+"g": 0,
+"c": "#ffb703",
+"p": 31,
+"cent": 0,
+"on": 1,
+"coche": 1
+},
+{
+"k": "treasure",
+"n": "Trésors",
+"g": 0,
+"c": "#e0a100",
+"p": 64,
+"cent": 1,
+"on": 1,
+"coche": 1
+},
+{
+"k": "doubloon",
+"n": "Doublons",
+"g": 0,
+"c": "#d4a373",
+"p": 77,
+"cent": 0,
+"on": 1,
+"coche": 1
+},
+{
+"k": "watch",
+"n": "Montres de luxe",
+"g": 0,
+"c": "#e0e1dd",
+"p": 38,
+"cent": 0,
+"on": 1,
+"coche": 1
+},
+{
+"k": "waink",
+"n": "Scans WAiNK",
+"g": 0,
+"c": "#7ae582",
+"p": 69,
+"cent": 1,
+"on": 1,
+"coche": 1
+},
+{
+"k": "underwater",
+"n": "Découvertes sous-marines",
+"g": 0,
+"c": "#2a9df4",
+"p": 81,
+"cent": 1,
+"on": 1,
+"coche": 1
+},
+{
+"k": "playlist",
+"n": "Playlists uniques",
+"g": 0,
+"c": "#e76f51",
+"p": 48,
+"cent": 1,
+"on": 1,
+"coche": 1
+},
+{
+"k": "bookswap",
+"n": "Échanges de livres",
+"g": 0,
+"c": "#9d4edd",
+"p": 8,
+"cent": 1,
+"on": 1,
+"coche": 1
+},
+{
+"k": "clothing",
+"n": "Vêtements à ramasser",
+"g": 0,
+"c": "#f28482",
+"p": 13,
+"cent": 0,
+"on": 1,
+"coche": 1
+},
+{
+"k": "scoop",
+"n": "Conteneurs SCOOP",
+"g": 0,
+"c": "#fb8500",
+"p": 56,
+"cent": 0,
+"on": 0,
+"coche": 1
+},
+{
+"k": "loot",
+"n": "Coffres à butin jaunes",
+"g": 0,
+"c": "#ffe066",
+"p": 75,
+"cent": 0,
+"on": 0,
+"coche": 1
+},
+{
+"k": "weapon",
+"n": "Armes",
+"g": 1,
+"c": "#8d99ae",
+"p": 73,
+"cent": 1,
+"on": 1,
+"coche": 1
+},
+{
+"k": "range",
+"n": "Stands de tir",
+"g": 1,
+"c": "#adb5bd",
+"p": 57,
+"cent": 1,
+"on": 1,
+"coche": 1
+},
+{
+"k": "easteregg",
+"n": "Easter eggs",
+"g": 2,
+"c": "#b5e48c",
+"p": 17,
+"cent": 0,
+"on": 1,
+"coche": 1
+},
+{
+"k": "meteorite",
+"n": "Météorites",
+"g": 2,
+"c": "#b5179e",
+"p": 42,
+"cent": 0,
+"on": 1,
+"coche": 1
+},
+{
+"k": "bottle",
+"n": "Messages dans une bouteille",
+"g": 2,
+"c": "#48cae4",
+"p": 41,
+"cent": 0,
+"on": 1,
+"coche": 1
+},
+{
+"k": "mural",
+"n": "Fresques 1010",
+"g": 2,
+"c": "#ff5d8f",
+"p": 44,
+"cent": 0,
+"on": 1,
+"coche": 1
+},
+{
+"k": "streetart",
+"n": "Street art Ahol",
+"g": 2,
+"c": "#06d6a0",
+"p": 0,
+"cent": 0,
+"on": 1,
+"coche": 1
+},
+{
+"k": "other",
+"n": "Divers",
+"g": 2,
+"c": "#ffffff",
+"p": 74,
+"cent": 0,
+"on": 1,
+"coche": 1
+},
+{
+"k": "safe",
+"n": "Coffres-forts",
+"g": 3,
+"c": "#c9a227",
+"p": 54,
+"cent": 0,
+"on": 0,
+"coche": 1
+},
+{
+"k": "store",
+"n": "Commerces à braquer",
+"g": 3,
+"c": "#8ecae6",
+"p": 15,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "smash",
+"n": "Smash 'n' Grabs",
+"g": 3,
+"c": "#f77f00",
+"p": 58,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "bank",
+"n": "Banques et chambres fortes",
+"g": 3,
+"c": "#e9c46a",
+"p": 4,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "towatm",
+"n": "DAB remorquables",
+"g": 3,
+"c": "#2ec4b6",
+"p": 63,
+"cent": 0,
+"on": 0,
+"coche": 1
+},
+{
+"k": "gang",
+"n": "Opérations de gangs",
+"g": 3,
+"c": "#d62828",
+"p": 24,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "kittylab",
+"n": "Labos Kitty Litter",
+"g": 3,
+"c": "#c86bfa",
+"p": 34,
+"cent": 0,
+"on": 0,
+"coche": 1
+},
+{
+"k": "payday",
+"n": "Prêts sur salaire",
+"g": 3,
+"c": "#bc6c25",
+"p": 47,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "fence",
+"n": "Receleurs et Pay n Spray",
+"g": 3,
+"c": "#9a8c98",
+"p": 46,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "stunt",
+"n": "Cascades",
+"g": 4,
+"c": "#ef476f",
+"p": 61,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "bridge",
+"n": "Sous le pont",
+"g": 4,
+"c": "#4361ee",
+"p": 65,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "knife",
+"n": "Vols sur la tranche",
+"g": 4,
+"c": "#4895ef",
+"p": 35,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "basejump",
+"n": "BASE jump et parachutisme",
+"g": 4,
+"c": "#3a86ff",
+"p": 6,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "race",
+"n": "Courses",
+"g": 4,
+"c": "#06d6a0",
+"p": 52,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "drone",
+"n": "Contre-la-montre en drone",
+"g": 4,
+"c": "#90e0ef",
+"p": 16,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "hoop",
+"n": "Paniers de basket",
+"g": 4,
+"c": "#fb8500",
+"p": 7,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "arcade",
+"n": "Jeux vidéo, billard et mini-golf",
+"g": 4,
+"c": "#b8c0ff",
+"p": 2,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "meditation",
+"n": "Lieux de méditation",
+"g": 4,
+"c": "#4cc9f0",
+"p": 79,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "bret",
+"n": "Decks cibles de Bret",
+"g": 4,
+"c": "#a3b18a",
+"p": 76,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "fishing",
+"n": "Spots de pêche",
+"g": 4,
+"c": "#00b4d8",
+"p": 22,
+"cent": 0,
+"on": 0,
+"coche": 1
+},
+{
+"k": "hunting",
+"n": "Chasse",
+"g": 4,
+"c": "#6a994e",
+"p": 33,
+"cent": 0,
+"on": 0,
+"coche": 1
+},
+{
+"k": "event",
+"n": "Événements aléatoires",
+"g": 4,
+"c": "#ff006e",
+"p": 53,
+"cent": 0,
+"on": 0,
+"coche": 1
+},
+{
+"k": "vehicle",
+"n": "Véhicules remarquables",
+"g": 5,
+"c": "#f72585",
+"p": 68,
+"cent": 1,
+"on": 0,
+"coche": 1
+},
+{
+"k": "safehouse",
+"n": "Planques et garages",
+"g": 6,
+"c": "#ffd60a",
+"p": 25,
+"cent": 0,
+"on": 0,
+"coche": 0
+},
+{
+"k": "shop",
+"n": "Boutiques et services",
+"g": 6,
+"c": "#80ed99",
+"p": 3,
+"cent": 0,
+"on": 0,
+"coche": 0
+},
+{
+"k": "food",
+"n": "Restauration, bars et clubs",
+"g": 6,
+"c": "#ff9f1c",
+"p": 60,
+"cent": 0,
+"on": 0,
+"coche": 0
+},
+{
+"k": "transport",
+"n": "Transports",
+"g": 6,
+"c": "#00bbf9",
+"p": 9,
+"cent": 0,
+"on": 0,
+"coche": 0
+},
+{
+"k": "civic",
+"n": "Police, hôpitaux et administrations",
+"g": 6,
+"c": "#577590",
+"p": 49,
+"cent": 0,
+"on": 0,
+"coche": 0
+},
+{
+"k": "leisure",
+"n": "Loisirs et sport",
+"g": 6,
+"c": "#9b5de5",
+"p": 28,
+"cent": 0,
+"on": 0,
+"coche": 0
+},
+{
+"k": "building",
+"n": "Bâtiments et monuments",
+"g": 6,
+"c": "#ced4da",
+"p": 36,
+"cent": 0,
+"on": 0,
+"coche": 0
+}
+],
+"types": [
+{
+"n": "Carte Legends Of Ratface",
+"c": 0
+},
+{
+"n": "Carte Right Wing",
+"c": 0
+},
+{
+"n": "Carte Delights",
+"c": 0
+},
+{
+"n": "Carte Nine1nine",
+"c": 0
+},
+{
+"n": "Carte Jack Of Hearts",
+"c": 0
+},
+{
+"n": "Carte Ed Comics",
+"c": 0
+},
+{
+"n": "Carte Los Santos Corkers",
+"c": 0
+},
+{
+"n": "Carte Vice City Club De Futbol",
+"c": 0
+},
+{
+"n": "Carte Liberty City Penetrators",
+"c": 0
+},
+{
+"n": "Carte Americas Next Top Hooker",
+"c": 0
+},
+{
+"n": "Carte Vice City Flamingos",
+"c": 0
+},
+{
+"n": "Carte Vice City Manatees",
+"c": 0
+},
+{
+"n": "Carte Vice City Narcos",
+"c": 0
+},
+{
+"n": "Carte Liberty City Wrath",
+"c": 0
+},
+{
+"n": "Carte Liberty City Swingers",
+"c": 0
+},
+{
+"n": "Carte Los Santos Panic",
+"c": 0
+},
+{
+"n": "Carte Backyard Wrestling",
+"c": 0
+},
+{
+"n": "Carte Los Santos Pounders",
+"c": 0
+},
+{
+"n": "Carte à collectionner",
+"c": 0
+},
+{
+"n": "Flamant à cocaïne",
+"c": 1
+},
+{
+"n": "Magazine",
+"c": 2
+},
+{
+"n": "Tatouage de magazine",
+"c": 2
+},
+{
+"n": "Style magazine de Lucia",
+"c": 2
+},
+{
+"n": "Style magazine de Jason",
+"c": 2
+},
+{
+"n": "Comics",
+"c": 2
+},
+{
+"n": "Colis caché",
+"c": 3
+},
+{
+"n": "Trésor",
+"c": 4
+},
+{
+"n": "Doublon",
+"c": 5
+},
+{
+"n": "Montre de luxe",
+"c": 6
+},
+{
+"n": "Curiosité WAiNK",
+"c": 7
+},
+{
+"n": "Monument WAiNK",
+"c": 7
+},
+{
+"n": "Sculpture WAiNK",
+"c": 7
+},
+{
+"n": "Découverte sous-marine",
+"c": 8
+},
+{
+"n": "Playlist unique",
+"c": 9
+},
+{
+"n": "Échange de livres",
+"c": 10
+},
+{
+"n": "Vêtements à ramasser",
+"c": 11
+},
+{
+"n": "Conteneur SCOOP",
+"c": 12
+},
+{
+"n": "Coffre à butin jaune",
+"c": 13
+},
+{
+"n": "Arme à ramasser",
+"c": 14
+},
+{
+"n": "Arme unique",
+"c": 14
+},
+{
+"n": "Stand de tir",
+"c": 15
+},
+{
+"n": "Easter egg",
+"c": 16
+},
+{
+"n": "Météorite",
+"c": 17
+},
+{
+"n": "Message dans une bouteille",
+"c": 18
+},
+{
+"n": "Fresque 1010",
+"c": 19
+},
+{
+"n": "Street art Ahol",
+"c": 20
+},
+{
+"n": "Voiture Wyman",
+"c": 21
+},
+{
+"n": "Vice City Portal",
+"c": 21
+},
+{
+"n": "Mission secondaire",
+"c": 21
+},
+{
+"n": "Point d'apparition d'animaux",
+"c": 21
+},
+{
+"n": "Rassemblement automobile",
+"c": 21
+},
+{
+"n": "Épave",
+"c": 21
+},
+{
+"n": "Concessionnaire automobile",
+"c": 21
+},
+{
+"n": "Waink Noflusher",
+"c": 21
+},
+{
+"n": "Gilet pare-balles",
+"c": 21
+},
+{
+"n": "Vêtement souvenir",
+"c": 21
+},
+{
+"n": "Vêtement de sport",
+"c": 21
+},
+{
+"n": "Coffre-fort",
+"c": 22
+},
+{
+"n": "Supérette",
+"c": 23
+},
+{
+"n": "Magasin d'alcool",
+"c": 23
+},
+{
+"n": "Smash 'n' Grab",
+"c": 24
+},
+{
+"n": "Banque",
+"c": 25
+},
+{
+"n": "DAB remorquable",
+"c": 26
+},
+{
+"n": "Opération de gang",
+"c": 27
+},
+{
+"n": "Labo Kitty Litter",
+"c": 28
+},
+{
+"n": "Prêt sur salaire",
+"c": 29
+},
+{
+"n": "Pay 'n' Spray",
+"c": 30
+},
+{
+"n": "Receleur",
+"c": 30
+},
+{
+"n": "Saut spécial",
+"c": 31
+},
+{
+"n": "Sous le pont",
+"c": 32
+},
+{
+"n": "Vol sur la tranche",
+"c": 33
+},
+{
+"n": "Parachutisme",
+"c": 34
+},
+{
+"n": "BASE jump",
+"c": 34
+},
+{
+"n": "Course",
+"c": 35
+},
+{
+"n": "Course de drones",
+"c": 36
+},
+{
+"n": "Panier de basket",
+"c": 37
+},
+{
+"n": "Salle d'arcade",
+"c": 38
+},
+{
+"n": "Billard",
+"c": 38
+},
+{
+"n": "Mini-golf",
+"c": 38
+},
+{
+"n": "Lieu de méditation",
+"c": 39
+},
+{
+"n": "Liste de cibles",
+"c": 40
+},
+{
+"n": "Spot de pêche",
+"c": 41
+},
+{
+"n": "Chasse",
+"c": 42
+},
+{
+"n": "Événement aléatoire",
+"c": 43
+},
+{
+"n": "Véhicule remarquable",
+"c": 44
+},
+{
+"n": "Demande de véhicule",
+"c": 44
+},
+{
+"n": "Point d'apparition de véhicule",
+"c": 44
+},
+{
+"n": "Garage",
+"c": 45
+},
+{
+"n": "Planque",
+"c": 45
+},
+{
+"n": "DAB",
+"c": 46
+},
+{
+"n": "Borne de recharge",
+"c": 46
+},
+{
+"n": "Magasin de vêtements",
+"c": 46
+},
+{
+"n": "Station-service",
+"c": 46
+},
+{
+"n": "Ammu-Nation",
+"c": 46
+},
+{
+"n": "Salon de coiffure",
+"c": 46
+},
+{
+"n": "Électronique",
+"c": 46
+},
+{
+"n": "Magasin de chaussures",
+"c": 46
+},
+{
+"n": "Atelier de personnalisation",
+"c": 46
+},
+{
+"n": "Salon de tatouage",
+"c": 46
+},
+{
+"n": "Location de véhicules",
+"c": 46
+},
+{
+"n": "Station de lavage",
+"c": 46
+},
+{
+"n": "Magasin de téléphonie",
+"c": 46
+},
+{
+"n": "Street food",
+"c": 47
+},
+{
+"n": "Bar",
+"c": 47
+},
+{
+"n": "Café et plats à emporter",
+"c": 47
+},
+{
+"n": "Restauration et boissons",
+"c": 47
+},
+{
+"n": "Café à emporter",
+"c": 47
+},
+{
+"n": "Boîte de nuit",
+"c": 47
+},
+{
+"n": "Arrêt de bus",
+"c": 48
+},
+{
+"n": "Héliport",
+"c": 48
+},
+{
+"n": "Parking couvert",
+"c": 48
+},
+{
+"n": "Gare",
+"c": 48
+},
+{
+"n": "Marina",
+"c": 48
+},
+{
+"n": "Aéroport",
+"c": 48
+},
+{
+"n": "Ferry",
+"c": 48
+},
+{
+"n": "Commissariat",
+"c": 49
+},
+{
+"n": "Caserne de pompiers",
+"c": 49
+},
+{
+"n": "Hôpital",
+"c": 49
+},
+{
+"n": "Salle de sport",
+"c": 50
+},
+{
+"n": "Golf",
+"c": 50
+},
+{
+"n": "Cinéma",
+"c": 50
+},
+{
+"n": "Monument",
+"c": 51
+},
+{
+"n": "Ville / Bourg",
+"c": 51
+}
+],
+"zones": [
+"Vice City",
+"Hamlet",
+"Key Lento",
+"Port Gellhorn",
+"Ambrosia",
+"",
+"Vice Beach",
+"Waning Sands",
+"Watson Bay",
+"Capri",
+"Gloriana Key"
+],
+"noms": [
+[
+"Vice City",
+503.9,
+489.7
+],
+[
+"Vice Beach",
+558.6,
+485.3
+],
+[
+"Gloriana Key",
+533.3,
+557
+],
+[
+"Hamlet",
+421.4,
+610.6
+],
+[
+"Capri",
+289.3,
+506.8
+],
+[
+"Key Lento",
+437,
+700.4
+],
+[
+"Watson Bay",
+358.9,
+619.5
+],
+[
+"Port Gellhorn",
+305.8,
+379.8
+],
+[
+"Ambrosia",
+415.8,
+380.8
+],
+[
+"Waning Sands",
+503.1,
+387.4
+]
+],
+"perso": 80
+}

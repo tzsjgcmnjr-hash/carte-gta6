@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr" data-fond="jour">
+<head>
+<meta charset="utf-8">
+<title>Carte GTA 6</title>
+<meta name="claude:search" content="Carte interactive de Leonida (GTA 6) pour mobile, en français. On y affiche les objets à collectionner, armes, easter eggs, braquages et activités, on coche ce qui est fait et on suit sa progression par catégorie. Fond de carte de jour ou de nuit, épingles colorées, panneaux coulissants.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#015a90">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Carte GTA 6">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="carte" aria-label="Carte de Leonida"></div>
+
+<header id="haut">
+  <div class="barre"><div class="cherche">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    <input id="q" type="search" placeholder="Arme, carte, lieu…" aria-label="Rechercher un point" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <button id="q-vide" hidden aria-label="Effacer la recherche">✕</button>
+  </div><button id="jour-nuit"><svg class="lune" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></svg><svg class="soleil" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></svg></button></div>
+  <button id="focus" hidden></button>
+  <ul id="resultats" hidden></ul>
+</header>
+
+<section id="volet" hidden aria-live="polite">
+  <button id="fermer" aria-label="Fermer le panneau">✕</button>
+  <div id="contenu"></div>
+</section>
+
+<nav id="onglets">
+  <button data-o="" class="ici"><svg viewBox="0 0 24 24"><path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg>Carte</button>
+  <button data-o="filtres"><svg viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></svg>Filtres</button>
+  <button data-o="progres"><svg viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.500"/></svg>Progression</button>
+  <button data-o="reglages"><svg viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4M4 16v4h16v-4"/></svg>Sauvegarde</button>
+</nav>
+<div id="info" role="status" hidden></div>
+<p id="attente">Chargement de la carte…</p>
+<script src="lib/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
